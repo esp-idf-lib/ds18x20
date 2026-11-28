@@ -14,7 +14,7 @@ endif()
 idf_component_register(
     SRCS ds18x20.c
     INCLUDE_DIRS .
-    REQUIRES ${ds18x20_backends} freertos log esp_idf_lib_helpers
+    REQUIRES ${ds18x20_backends} freertos log
 )
 
 include(eil_ci)

@@ -5,7 +5,5 @@ dependencies:
   esp-idf-lib/ds18x20:
     version: "*"
     override_path: "../../../"
-  esp-idf-lib/esp_idf_lib_helpers:
-    version: "*"
   esp-idf-lib/onewire:
     version: "*"
